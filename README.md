@@ -2,7 +2,7 @@
 
 ## Compiler compatibility
 
-Requires Kinmokusei v0.4.7 or newer. CI tests both v0.4.7 and v0.4.12.
+Requires Kinmokusei v0.4.7 or newer. CI tests v0.4.7, v0.4.12, and v0.4.15.
 
 Text parameters, results, and collections use `bstring` to preserve the previous
 byte-oriented behavior of Go strings. Scalar verified `string` arguments can still widen to
@@ -42,7 +42,7 @@ Use the 0.1.x library series with older Kinmokusei compilers.
 Add the tagged package to a Kinmokusei application and import its public module:
 
 ```sh
-keika deps add github.com/puffball1567/kinmokusei-cli@v0.2.1
+keika deps add github.com/puffball1567/kinmokusei-cli@v0.2.2
 ```
 
 ```ts

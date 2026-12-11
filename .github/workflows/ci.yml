@@ -54,7 +54,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        kinmokusei: ["0.4.7", "0.4.12"]
+        kinmokusei: ["0.4.7", "0.4.12", "0.4.15"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
