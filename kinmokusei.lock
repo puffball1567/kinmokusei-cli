@@ -1,6 +1,6 @@
 {
   "lockVersion": 4,
-  "manifestHash": "sha256:fd6c8e6e20cca0119f07749938a1b3cbb250b2f670113cb81b02c04de1fbabde",
+  "manifestHash": "sha256:36fc81bb230579407775d0de599fd5dcb7f56d70bdabdff536637c53961267d1",
   "goVersion": "1.23",
   "target": {
     "goos": "linux",
